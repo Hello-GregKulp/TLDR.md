@@ -1,0 +1,12 @@
+---
+description: Read repo-local TLDR.md before non-trivial edits
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+Before non-trivial edits, read `TLDR.md` at the repository root.
+
+Use it as the repo-local orientation layer: what to inspect first, what matters, what not to touch casually, and how to validate changes.
+
+If `TLDR.md` conflicts with the user's request or appears stale, surface the issue before proceeding.
